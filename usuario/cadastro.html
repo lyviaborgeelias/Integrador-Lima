@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Cadastro | Estrelinha Kids</title>
+    <link rel="stylesheet" href="css/auth.css"/>
+</head>
+<body>
+
+    <main class="auth">
+        <section class="authBox">
+            <h1>Cadastre-se</h1>
+
+            <form action="compra.html">
+                <label for="nome">Nome completo</label>
+                <input id="nome" type="text" placeholder="Seu nome completo"
+                    required autocomplete="name"/>
+
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="seu@email.com"
+                    required autocomplete="email"/>
+
+                <label for="senha">Senha</label>
+                <input id="senha" type="password" placeholder="********"
+                    required autocomplete="new-password"/>
+
+                <label for="confirmar">Confirmar senha</label>
+                <input id="confirmar" type="password" placeholder="********"
+                    required autocomplete="new-password"/>
+
+                <button type="submit">Cadastrar</button>
+            </form>
+
+            <p class="link">
+                Já tem conta?
+                <a href="login.html">Faça login</a>
+            </p>
+        </section>
+    </main>
+
+</body>
+</html>

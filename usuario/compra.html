@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Concluir Compra | Estrelinha Kids</title>
+    <link rel="stylesheet" href="css/compra.css"/>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <span class="logo">Estrelinha Kids</span>
+        </nav>
+    </header>
+    <main class="checkout">
+        <section class="checkoutBox">
+            <h2>Endereço de Entrega</h2>
+
+            <article class="formGroup">
+                <label for="nome">Nome Completo</label>                
+                <input type="text" placeholder="Nome do responsável" required autocomplete="nome"/>
+            </article>
+
+            <article class="formGroup">
+                <label for="cep">CEP</label> 
+                <input type="text" placeholder="00000-000" required autocomplete="cep">
+            </article>
+
+            <article class="formGroup">
+                <label for="text">Endereço Completo</label> 
+                <input type="text" placeholder="Rua, número e complemento" required autocomplete="text"/>
+            </article>
+
+            <article class="formGroup">
+                <label for="cidade">Cidade</label> 
+                <input type="cidade" placeholder="Cidade" required autocomplete="cidade"/>
+            </article>
+
+            <article class="formGroup">
+                <label for="estado">Estado</label> 
+                <input type="estado" placeholder="UF" required autocomplete="estado"/>
+            </article>
+        </section>
+
+        <section class="checkoutBox resumo">
+            <h2>Resumo do Pedido</h2>
+
+            <article class="linha">
+                <span>Subtotal</span>
+                <span>R$ 189,70</span>
+            </article>
+
+            <article class="linha">
+                <span>Frete</span>
+                <span>R$ 15,00</span>
+            </article>
+
+            <article class="linhaTotal">
+                <span>Total</span>
+                <span>R$ 204,70</span>
+            </article>
+
+            <button class="btnFinalizar" onclick="window.location.href='index.html'">Concluir Pedido</button>
+            <p id="mensagem-sucesso"></p>
+        </section>
+    </main>
+</body>
+</html>

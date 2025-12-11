@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Painel do Administrador</title>
+    <link rel="stylesheet" href="css/adicionar.css" />
+</head>
+<body>
+    <a class="skipLink" href="#conteudo">Ir para o conteúdo principal</a>
+    <header>
+        <h1 class="tituloPagina">
+            Adicionar / Gerenciar Produtos
+        </h1>
+    </header>
+    <main id="conteudo">
+        <section id="adicionarProduto" class="secaoFormulario" aria-labelledby="tituloAdicionar">
+            <form class="formularioProduto" aria-label="Formulário de novo produto">
+                <fieldset class="campoForm">
+                    <legend class="campoLegenda">Nome do Produto</legend>
+                    <label class="visuallyHidden" for="nomeProduto">Nome</label>
+                    <input id="nomeProduto"
+                           class="campoInput"
+                           type="text"
+                           required
+                           placeholder="Nome do produto" />
+                </fieldset>
+
+                <fieldset class="campoForm">
+                    <legend class="campoLegenda">Preço</legend>
+                    <label class="visuallyHidden" for="precoProduto">Preço</label>
+                    <input id="precoProduto"
+                           class="campoInput"
+                           type="number"
+                           step="0.01"
+                           required
+                           placeholder="Preço em reais" />
+                </fieldset>
+
+                <fieldset class="campoForm">
+                    <legend class="campoLegenda">Imagem</legend>
+                    <label class="visuallyHidden" for="imagemProduto">Selecione a imagem</label>
+                    <input id="imagemProduto"
+                           class="campoInput"
+                           type="file"
+                           accept="image/*"
+                           required />
+                </fieldset>
+
+                <fieldset class="campoForm">
+                    <legend class="campoLegenda">Descrição</legend>
+                    <label class="visuallyHidden" for="descricaoProduto">Descrição</label>
+                    <textarea id="descricaoProduto"
+                              class="campoInput"
+                              rows="4"
+                              required
+                              placeholder="Descrição completa do produto"></textarea>
+                </fieldset>
+                <section class="areaBotoes">
+                    <button type="submit" class="botaoPrincipal">
+                        Adicionar Produto
+                    </button>
+                </section>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p class="rodapeTexto">
+            © 2025 Estrelinha Kids — Área Administrativa
+        </p>
+    </footer>
+</body>
+</html>

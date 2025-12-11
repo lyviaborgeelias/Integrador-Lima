@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: 'plutosans';
+    src: url("../fontes/plutosans/HvDTrial_PlutoSans-Light-BF648692ea282f8.otf");
+}
+@font-face {
+    font-family: 'titulo';
+    src: url("../fontes/plutosans/HvDTrial_PlutoSans-CondMedium-BF648692eaac104.otf");
+}
+
+:root {
+    --bg: #f3f6ff;
+    --card: #ffffff;
+    --accent: #00b7c8;
+    --muted: #3b5d7a;
+    --text: #222222;
+    --shadow: rgba(0, 0, 0, 0.12);
+    --radius: 14px;
+}
+
+.skipLink {
+    position: absolute;
+    left: -9999px;
+}
+
+.skipLink:focus {
+    left: 10px;
+    top: 10px;
+    padding: 8px 12px;
+    background: var(--accent);
+    color: #fff;
+    border-radius: 6px;
+    z-index: 1000;
+}
+
+.visuallyHidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip: rect(1px, 1px, 1px, 1px);
+}
+
+body {
+    font-family: 'plutosans';
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+}
+
+.tituloPagina {
+    font-family: 'titulo';
+    text-align: center;
+    padding: 26px;
+    font-size: 2rem;
+    color: var(--muted);
+}
+
+.secaoFormulario {
+    max-width: 420px;
+    margin: 10px auto;
+    background: var(--card);
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: 0 6px 20px var(--shadow);
+}
+
+.formularioProduto {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.campoForm {
+    border: none;
+    text-align: left;
+}
+
+.campoLegenda {
+    margin-bottom: 5px;
+    color: var(--muted);
+    font-weight: 600;
+}
+
+.campoInput {
+    width: 100%;
+    padding: 10px;
+    border-radius: var(--radius);
+    border: 1px solid #ccd4e2;
+    font-size: 1rem;
+}
+
+.campoInput:focus-visible {
+    outline: 3px solid var(--accent);
+}
+
+.areaBotoes {
+    text-align: center;
+}
+
+.botaoPrincipal {
+    padding: 12px 26px;
+    border-radius: var(--radius);
+    border: none;
+    background: var(--accent);
+    color: #ffffff;
+    font-size: 1.1rem;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+.rodapeTexto {
+    color: var(--muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+}

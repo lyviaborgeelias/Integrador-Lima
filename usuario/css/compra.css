@@ -1,0 +1,111 @@
+@font-face {
+    font-family: 'plutosans';
+    src: url("../fontes/plutosans/HvDTrial_PlutoSans-Light-BF648692ea282f8.otf");
+}
+@font-face {
+    font-family: 'titulo';
+    src: url("../fontes/plutosans/HvDTrial_PlutoSans-CondMedium-BF648692eaac104.otf");
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'plutosans', Arial, sans-serif;
+    background: #fff;
+    color: #333;
+}
+
+.navbar {
+    padding: 16px 32px;
+    background: #e0ecff;
+    border-bottom: 3px solid rgba(0,0,0,0.04);
+}
+
+.logo {
+    font-family: 'titulo', Arial;
+    font-size: 1.8rem;
+    color: #1F4461;
+}
+
+.checkout {
+    max-width: 1100px;
+    margin: 60px auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+}
+
+.checkoutBox {
+    border: 1px solid #1F4461;
+    background: #fff;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.checkoutBox h2 {
+    margin-bottom: 20px;
+    color: #1F4461;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.formGroup label {
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.formGroup input {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.formGroup input:focus {
+    outline: none;
+    border-color: #00464D;
+}
+
+.resumo .linha {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+
+.resumo .total {
+    border-top: 2px solid rgba(0,0,0,0.15);
+    padding-top: 14px;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.btnFinalizar {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    border-radius: 30px;
+    border: none;
+    background: #1F4461;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btnFinalizar:hover {
+    background: #00464D;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+    .checkout {
+        grid-template-columns: 1fr;
+    }
+}

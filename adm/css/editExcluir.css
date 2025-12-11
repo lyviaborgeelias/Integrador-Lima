@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: 'plutosans';
+    src: url("../fontes/plutosans/HvDTrial_PlutoSans-Light-BF648692ea282f8.otf");
+}
+@font-face {
+    font-family: 'titulo';
+    src: url("../fontes/plutosans/HvDTrial_PlutoSans-CondMedium-BF648692eaac104.otf");
+}
+:root {
+    --bg: #f3f6ff;
+    --card: #ffffff;
+    --accent: #00b7c8;
+    --muted: #3b5d7a;
+    --text: #222222;
+    --shadow: rgba(0, 0, 0, 0.12);
+    --radius: 16px;
+}
+
+.skipLink {
+    position: absolute;
+    left: -9999px;
+}
+
+.skipLink:focus {
+    left: 10px;
+    top: 10px;
+    padding: 8px 12px;
+    background: var(--accent);
+    color: #fff;
+    border-radius: 6px;
+    z-index: 1000;
+}
+
+body {
+    font-family: 'plutosans';
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+}
+
+header {
+    padding: 28px;
+    text-align: center;
+}
+
+.tituloPagina {
+    font-size: 2rem;
+    color: var(--muted);
+    font-weight: 700;
+}
+
+figure {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+}
+
+.secaoLista {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.listaTabela {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 26px;
+}
+
+.itemProduto {
+    background: var(--card);
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: 0 4px 14px var(--shadow);
+    transition: transform 0.2s;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+}
+
+.itemProduto:hover {
+    transform: translateY(-6px);
+}
+
+.imagemProduto {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: var(--radius);
+    margin-bottom: 0;
+}
+
+.produtoInfo {
+    color: var(--muted);
+    font-weight: 600;
+    text-align: left;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.acoesProduto {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.acoesLista {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+}
+
+.botaoEditar,
+.botaoExcluir {
+    display: inline-block;
+    padding: 10px 16px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: var(--radius);
+    color: #fff;
+    transition: opacity 0.2s;
+}
+
+.botaoEditar {
+    background: #3b5d7a;
+    color: #fff;
+}
+
+.botaoExcluir {
+    background: #dc3545;
+}
+
+.botaoEditar:hover,
+.botaoExcluir:hover {
+    opacity: 0.85;
+}
+
+footer {
+    padding: 25px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.rodapeTexto {
+    color: var(--muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+}

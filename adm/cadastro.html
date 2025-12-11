@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cadastro do Administrador</title>
+    <link rel="stylesheet" href="css/logincadastro.css" />
+</head>
+
+<body>
+
+    <a class="skipLink" href="#conteudo">Ir para o conteúdo</a>
+
+    <header>
+        <h1 class="tituloPagina">
+            Cadastro do Administrador
+        </h1>
+    </header>
+
+    <main id="conteudo">
+
+        <section class="formContainer" aria-labelledby="tituloCadastro">
+            <h2 id="tituloCadastro">
+                Cadastro
+            </h2>
+
+            <form class="formulario" aria-label="Formulário de Cadastro de Administrador">
+
+                <fieldset class="campoForm">
+                    <legend class="campoLegenda">Nome Completo</legend>
+                    <label class="visuallyHidden" for="nomeAdm">Digite seu nome completo</label>
+                    <input id="nomeAdm"
+                           class="campoInput"
+                           type="text"
+                           required
+                           placeholder="Seu nome" />
+                </fieldset>
+
+                <fieldset class="campoForm">
+                    <legend class="campoLegenda">E-mail</legend>
+                    <label for="emailAdm" class="visuallyHidden">
+                        Digite seu e-mail
+                    </label>
+                    <input id="emailAdm"
+                           class="campoInput"
+                           type="email"
+                           required
+                           autocomplete="email"
+                           placeholder="nome@exemplo.com" />
+                </fieldset>
+
+                <fieldset class="campoForm">
+                    <legend class="campoLegenda">Senha</legend>
+                    <label for="senhaAdm" class="visuallyHidden">
+                        Crie uma senha
+                    </label>
+                    <input id="senhaAdm"
+                           class="campoInput"
+                           type="password"
+                           required
+                           autocomplete="new-password"
+                           placeholder="Crie uma senha" />
+                </fieldset>
+
+                <fieldset class="campoForm">
+                    <legend class="campoLegenda">Confirmar Senha</legend>
+                    <label for="confirmarSenhaAdm" class="visuallyHidden">
+                        Confirme a senha
+                    </label>
+                    <input id="confirmarSenhaAdm"
+                           class="campoInput"
+                           type="password"
+                           required
+                           autocomplete="new-password"
+                           placeholder="Repita a senha" />
+                </fieldset>
+
+                <section class="areaBotoes">
+                    <button type="submit" class="botaoPrincipal" onclick="window.location.href='dashboard.html'">
+                        Cadastrar
+                    </button>
+
+                    <a href="login.html" target="_blank" class="linkAlternativo">
+                        Já tenho conta
+                    </a>
+                </section>
+
+            </form>
+
+        </section>
+    </main>
+
+    <footer>
+        <p class="rodapeTexto">
+            © 2025 Estrelinha Kids — Painel Administrativo
+        </p>
+    </footer>
+
+</body>
+</html>

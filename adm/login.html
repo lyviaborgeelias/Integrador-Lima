@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login do Administrador</title>
+    <link rel="stylesheet" href="css/logincadastro.css" />
+</head>
+
+<body>
+
+    <a class="skipLink" href="#conteudo">Ir para o conteúdo</a>
+
+    <header>
+        <h1 class="tituloPagina">
+            Acesso do Administrador
+        </h1>
+    </header>
+
+    <main id="conteudo">
+
+        <section class="formContainer" aria-labelledby="tituloLogin">
+            <h2 id="tituloLogin">
+                Login
+            </h2>
+
+            <form class="formulario" aria-label="Formulário de Login do Administrador">
+
+                <fieldset class="campoForm">
+                    <legend class="campoLegenda">E-mail</legend>
+                    <label for="emailAdm" class="visuallyHidden">
+                        Digite seu e-mail
+                    </label>
+                    <input id="emailAdm"
+                           class="campoInput"
+                           type="email"
+                           required
+                           autocomplete="email"
+                           placeholder="nome@exemplo.com" />
+                </fieldset>
+
+                <fieldset class="campoForm">
+                    <legend class="campoLegenda">Senha</legend>
+                    <label for="senhaAdm" class="visuallyHidden">
+                        Digite sua senha
+                    </label>
+                    <input id="senhaAdm"
+                           class="campoInput"
+                           type="password"
+                           required
+                           autocomplete="current-password"
+                           placeholder="Digite sua senha" />
+                </fieldset>
+
+                <section class="areaBotoes">
+                    <button type="submit" class="botaoPrincipal" onclick="window.location.href='dashboard.html'">
+                        Entrar
+                    </button>
+
+                    <a href="cadastro.html" class="linkAlternativo" target="_blank">
+                        Criar conta de administrador
+                    </a>
+                </section>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p class="rodapeTexto">
+            © 2025 Estrelinha Kids — Painel Administrativo
+        </p>
+    </footer>
+
+</body>
+</html>

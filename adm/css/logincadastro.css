@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: 'plutosans';
+    src: url("../fontes/plutosans/HvDTrial_PlutoSans-Light-BF648692ea282f8.otf");
+}
+@font-face {
+    font-family: 'titulo';
+    src: url("../fontes/plutosans/HvDTrial_PlutoSans-CondMedium-BF648692eaac104.otf");
+}
+:root {
+    --bg: #f7f9ff;
+    --card: #ffffff;
+    --accent: #00b7c8;
+    --text: #222222;
+    --muted: #3b5d7a;
+    --radius: 12px;
+    --shadow: rgba(0, 0, 0, 0.12);
+}
+
+body {
+    background: var(--bg);
+    font-family: 'plutosans';
+    color: var(--text);
+    line-height: 1.5;
+}
+
+.skipLink {
+    position: absolute;
+    left: -9999px;
+}
+
+.skipLink:focus {
+    left: 10px;
+    top: 10px;
+    padding: 10px;
+    background: var(--accent);
+    color: #fff;
+    border-radius: 6px;
+}
+
+.tituloPagina {
+    font-family: 'titulo';
+    text-align: center;
+    padding: 26px;
+    font-size: 2rem;
+    color: var(--muted);
+}
+
+.formContainer {
+    max-width: 420px;
+    margin: 20px auto;
+    background: var(--card);
+    padding: 26px;
+    border-radius: var(--radius);
+    box-shadow: 0 6px 20px var(--shadow);
+    text-align: center;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.campoForm {
+    border: none;
+    text-align: left;
+}
+
+.campoLegenda {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--muted);
+    margin-bottom: 6px;
+}
+
+.campoInput {
+    width: 100%;
+    padding: 10px;
+    border-radius: var(--radius);
+    border: 1px solid #cbd3df;
+    font-size: 1rem;
+}
+
+.campoInput:focus-visible {
+    outline: 3px solid var(--accent);
+    border-color: var(--accent);
+}
+
+.areaBotoes {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.botaoPrincipal {
+    background: var(--accent);
+    color: #ffffff;
+    padding: 12px;
+    border: none;
+    font-size: 1.1rem;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.botaoPrincipal:hover {
+    filter: brightness(1.1);
+}
+
+.linkAlternativo {
+    text-decoration: none;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.linkAlternativo:hover {
+    text-decoration: underline;
+}
+
+.visuallyHidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(1px, 1px, 1px, 1px);
+}
+
+footer {
+    margin-top: 30px;
+    text-align: center;
+    padding: 20px;
+}
+
+.rodapeTexto {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+}

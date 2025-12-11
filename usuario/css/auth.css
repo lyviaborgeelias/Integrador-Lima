@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'plutosans';
+    src: url("../fontes/plutosans/HvDTrial_PlutoSans-Light-BF648692ea282f8.otf");
+}
+@font-face {
+    font-family: 'titulo';
+    src: url("../fontes/plutosans/HvDTrial_PlutoSans-CondMedium-BF648692eaac104.otf");
+}
+
+:root{
+    --bg: #fff;
+    --page-bg: #e0ecff;
+    --panel: #fefef3;
+    --accent: #00464D;
+    --muted: #1F4461;
+    --shadow: rgba(0,0,0,0.10);
+}
+
+body {
+    font-family: 'plutosans', Arial, sans-serif;
+    background: var(--page-bg);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.auth {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+.authBox {
+    background: var(--panel);
+    padding: 32px;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px var(--shadow);
+    width: 100%;
+    max-width: 420px;
+    border: 1px solid var(--muted);
+}
+
+.authBox h1 {
+    text-align: center;
+    margin-bottom: 28px;
+    color: var(--muted);
+    font-size: 1.8rem;
+    font-family: 'titulo';
+}
+
+.authBox form {
+    display: flex;
+    flex-direction: column;
+}
+
+.authBox label {
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.authBox input {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    margin-bottom: 18px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+.authBox input:focus {
+    border-color: var(--accent);
+}
+
+.authBox button {
+    padding: 14px;
+    border-radius: 30px;
+    border: none;
+    background: var(--muted);
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    transition:  0.2s;
+    font-size: 1rem;
+}
+
+.authBox button:hover {
+    background: var(--accent);
+}
+
+.link {
+    margin-top: 22px;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+.link a {
+    text-decoration: none;
+    font-weight: 700;
+    color: var(--muted);
+}
+
+.link a:hover {
+    text-decoration: underline;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+}

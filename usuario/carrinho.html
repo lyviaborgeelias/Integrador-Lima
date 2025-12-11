@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Carrinho | Estrelinha Kids</title>
+    <link rel="stylesheet" href="css/carrinho.css"/>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <span class="logo">Estrelinha Kids</span>
+        </nav>
+    </header>
+    <main class="carrinho">
+        <section class="carrinhoContainer">
+            <article class="carrinhoItens">
+                <h1>Meu Carrinho</h1>
+                <section class="item">
+                    <img src="fotos/meninos/macacao_leaozinho.jpg" alt="Macacão Leãozinho"/>
+                    <article class="itemInfo">
+                        <h2>Macacão Leãozinho</h2>
+                        <p>R$ 69,90</p>
+                    </article>
+                    <input type="number" value="1" min="1"/>
+                    <span class="itemTotal">R$ 69,90</span>
+                </section>
+                <section class="item">
+                    <img src="fotos/meninas/casaquinho_azul.jpg" alt="Casaquinho Azul"/>
+                    <article class="itemInfo">
+                        <h2>Casaquinho Azul</h2>
+                        <p>R$ 59,90</p>
+                    </article>
+                    <input type="number" value="2" min="1"/>
+                    <span class="itemTotal">R$ 119,80</span>
+                </section>
+            </article>
+            <aside class="resumo">
+                <h2>Resumo</h2>
+                <p>Subtotal<span>R$ 189,70</span></p>
+                <p>Frete<span>R$ 15,00</span></p>
+                <hr>
+                <p class="total">Total <span>R$ 204,70</span></p>
+                <button onclick="window.location.href='Login.html'" >Finalizar Compra</button>
+            </aside>
+        </section>
+    </main>
+</body>
+</html>

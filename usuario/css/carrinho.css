@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: 'plutosans';
+    src: url("../fontes/plutosans/HvDTrial_PlutoSans-Light-BF648692ea282f8.otf");
+}
+@font-face {
+    font-family: 'titulo';
+    src: url("../fontes/plutosans/HvDTrial_PlutoSans-CondMedium-BF648692eaac104.otf");
+}
+
+body {
+    font-family: 'plutosans';
+    background: #fff;
+    color: #333;
+}
+
+.navbar {
+    padding: 16px 32px;
+    background: #e0ecff;
+    border-bottom: 3px solid rgba(0,0,0,0.04);
+}
+
+.logo {
+    font-family: 'titulo';
+    font-size: 2rem;
+    color: #1F4461;
+}
+
+.carrinho {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.carrinhoContainer {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+.carrinhoItens h1 {
+    margin-bottom: 20px;
+}
+
+.item {
+    border: 1px solid #1F4461;
+    display: grid;
+    grid-template-columns: 90px 1fr 80px 120px;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    border-radius: 14px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+}
+
+.item img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.itemInfo h2 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.itemInfo p {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1F4461;
+}
+
+.item input {
+    width: 60px;
+    padding: 6px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+.itemTotal {
+    font-weight: 700;
+}
+
+.resumo {
+    border: 2px solid  rgba(0,0,0,0.08);
+    background: #fefef3;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    height: fit-content;
+}
+
+.resumo h2 {
+    margin-bottom: 20px;
+    color: #1F4461;
+}
+
+.resumo p {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.resumo .total {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.resumo button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 14px;
+    background: #1F4461;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.resumo button:hover {
+    background: #1F4461;
+}
+
+@media (max-width: 900px) {
+    .carrinhoContainer {
+        grid-template-columns: 1fr;
+    }
+
+    .item {
+        grid-template-columns: 70px 1fr 70px 90px;
+        font-size: 0.9rem;
+    }
+}

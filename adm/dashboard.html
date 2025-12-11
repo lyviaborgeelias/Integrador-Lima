@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dashboard | Administrador</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Acesso Administrador</div>
+        </nav>
+            <img src="banner.svg" alt="Banner"/>
+    </header>
+    <main id="conteudo">
+
+        <section id="resumo" class="secaoCards" aria-labelledby="tituloResumo">
+            <h2 id="tituloResumo">Resumo do Sistema</h2>
+
+            <section class="cardsResumo">
+                <article class="cardInfo">
+                    <h3 class="cardTitulo">Produtos cadastrados</h3>
+                    <p class="cardNumero">120</p>
+                </article>
+
+                <article class="cardInfo">
+                    <h3 class="cardTitulo">Pedidos ativos</h3>
+                    <p class="cardNumero">18</p>
+                </article>
+
+                <article class="cardInfo">
+                    <h3 class="cardTitulo">Usuários cadastrados</h3>
+                    <p class="cardNumero">304</p>
+                </article>
+            </section>
+        </section>
+
+        <section id="metricas" class="metricasSecao" aria-labelledby="tituloMetricas">
+            <h2 id="tituloMetricas">Métricas Recentes</h2>
+
+            <figure class="grafico">
+                <img src="grafico.svg" alt="Gráfico de vendas da semana" class="graficoImagem" />
+                <figcaption class="graficoLegenda">Vendas da última semana</figcaption>
+            </figure>
+        </section>
+
+        <section id="conteudo">
+            <h2 id="tituloPainel">Painel Administrativo</h2>
+            <nav class="menuAdm" aria-label="Menu administrativo">
+                <ul class="menuLista">
+                    <li>
+                        <a class="menuLink" href="adicionar.html" target="_blank">
+                            ➕ Adicionar Produto
+                        </a>
+                    </li>
+                    <li>
+                        <a class="menuLink" href="editExcluir.html" target="_blank">
+                            📝 Editar Produto ou ❌ Excluir Produto
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </section>
+    </main>
+    <footer>
+        <p class="rodapeTexto">© 2025 Estrelinha Kids — Área Administrativa</p>
+    </footer>
+</body>
+</html>
